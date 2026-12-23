@@ -14,5 +14,5 @@ Tools used:
 5. CSS
 
 Branching  Stratergy
-Main branch: contains the final and stable code
-feature Branch: specific feature such as employe login, leave application, admin dashboard
+1. Main branch: contains the final and stable code
+2. feature Branch: specific feature such as employe login, leave application, admin dashboard
