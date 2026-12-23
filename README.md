@@ -7,11 +7,11 @@ employee can easily apply a online leave and andministrator to approve or reject
 
 
 Tools used:
-VS code
-Python
-Flask
-HTML
-CSS
+1. VS code
+2. Python
+3. Flask
+4. HTML
+5. CSS
 
 Branching  Stratergy
 Main branch: contains the final and stable code
