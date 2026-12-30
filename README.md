@@ -20,6 +20,7 @@ Branching  Stratergy
 
 
 Stakeholders 
+
 1.Admin-
        Manage Employee Records , monitors leave applications and maintain the system.
        
