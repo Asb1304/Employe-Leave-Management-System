@@ -35,7 +35,6 @@ Stakeholders
 
 5.Project Developer-
       design develops test and maintains the system.
-
 6. Company management/orgnization-
      use leave reports to monitor employee attendance and leave management.
 
