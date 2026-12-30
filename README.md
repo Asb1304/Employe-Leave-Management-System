@@ -21,13 +21,22 @@ Branching  Stratergy
 
 Stakeholders 
 1.Admin-
- Manage Employee Records , monitors leave applications and maintain the system.
- 2.Employee-  Register, log in, apply for leave and check their leave status and history.
-3.Department-maintain employee information maintain leave policies and monitor leave records.
-4.Manager- previous employee leave applications and approve or reject leave request.
-5.Project Developer- design develops test and maintains the system.
+       Manage Employee Records , monitors leave applications and maintain the system.
+       
+2.Employee- 
+       Register, log in, apply for leave and check their leave status and history.
+
+3.Department-
+       maintain employee information maintain leave policies and monitor leave records.
+
+4.Manager-
+       previous employee leave applications and approve or reject leave request.
+
+5.Project Developer-
+      design develops test and maintains the system.
+
 6. Company management/orgnization-
-           use leave reports to monitor employee attendance and leave management.
+     use leave reports to monitor employee attendance and leave management.
 
 
 
