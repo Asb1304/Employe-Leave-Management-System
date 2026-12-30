@@ -26,7 +26,7 @@ Stakeholders
           Register, log in, apply for leave and check their leave status and history. 
 3. department-
           maintain employee information maintain leave policies and monitor leave records.
-   4.Manager-
+4.Manager-
           previous employee leave applications and approve or reject leave request.
 5.Project Developer-
           design develops test and maintains the system.
